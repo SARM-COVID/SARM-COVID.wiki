@@ -1,26 +1,21 @@
-# List of process split by roles
+# Liste des procédures 
 
-## Account Manager
-### Validate referee identity through manual 2FA.
-How?
-Linkedin?
-professional email? (Allowed domains…)
+## Responsable des comptes (Account manager)
+Valider l’identité des référents manuellement (identification à deux facteurs).
+De quelle manière ? Linkedin ? Email professionnel ? Nom de domaine autorisé ?
 
-### How to add a validated referee?
-Invitation by email only with editor status. (No shareable link)
-Why? 
-Necessary restrictions to avoid unintended personal data share or copy.
-With email invite, if needed, and AM can ban and remove a referee. (List causes of issues)
+### Comment ajouter des référents vérifiés ?
+Invitation par email avec un statut éditeur (visualisation, modifications légères, mais pas de lien partageable)
+Pourquoi ? Nécessaires restriction pour éviter l’exploitation malveillante de données personnelles.
+Protection minimale grâce à une invitation mail. Si besoin, le responsable des comptes peut bannir et / ou retirer de la liste un référent (liste noire). 
 
-## Referee
-Read the (air)table list of volunteers (Could be helped by an AM)
-Use relevant filters to speed search results.
-If a volunteer is found needed and contacted referred will add in the last column the status : 
-* To contact
-* Contacted
-* On a mission
-* mission ended
-* mission canceled
+## Référents
+Consultation de la liste de volontaires (éventuellement aidé par le responsable des comptes). Utilisation de filtres pertinents pour accélérer et réduire la recherche. 
+Si un volontaire est adéquat à la recherche, il est nécessaire de modifier son statut dans la dernière colonne :
+- À contacter 
+- Contacté
+- En mission
+- Mission terminée
+- Mission annulée 
 
-And mention who contacted the volunteer.
-Use dropdown to found your referee airtable record.
+Ajouter la mention du référent qui a contacté le volontaire en question via le menu déroulant répertoriant la liste des référents. 
